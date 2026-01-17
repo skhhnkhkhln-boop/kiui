@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="UTF-8">
+<title>رواية مدينة الرماد</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- الفهرس -->
+    <aside class="sidebar">
+        <h3>فهرس الفصول</h3>
+        <ul id="chapter-list"></ul>
+    </aside>
+
+    <!-- الكتاب -->
+    <main class="book">
+        <div class="top-controls">
+            <button onclick="toggleNight()">🌙</button>
+            <button onclick="fontSize(1)">A+</button>
+            <button onclick="fontSize(-1)">A-</button>
+            <button onclick="exportPDF()">📘 PDF</button>
+        </div>
+
+        <img id="chapter-image">
+
+        <h2 id="chapter-title"></h2>
+        <p id="chapter-text"></p>
+
+        <div class="controls">
+            <button onclick="prevChapter()">السابق</button>
+            <button onclick="nextChapter()">التالي</button>
+        </div>
+    </main>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
